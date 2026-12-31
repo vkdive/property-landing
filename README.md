@@ -11,6 +11,7 @@ property-landing/
 ├── assets/
 │   ├── site.css
 │   ├── campaign.js
+│   ├── contact-config.js       # WhatsApp enquiry destination
 │   ├── hero.jpg                # previous local placeholder
 │   ├── apartment-1.jpg         # previous local placeholder
 │   └── apartment-2.jpg         # previous local placeholder
@@ -33,7 +34,9 @@ Ads should link directly to the relevant property URL. Example:
 https://hypenation.in/vsrealtors/property1/?utm_source=facebook&utm_medium=paid_social&utm_campaign=property_leads&utm_content=property1_feed
 ```
 
-The campaign script carries UTM values and `fbclid` from the collection page to a property page and places attribution values, referrer, page URL, and property ID in each enquiry form. Each form asks for name, phone, email, budget, configuration, buying timeline, purchase purpose, preferred contact method, site-visit interest, and any other requirements. Forms are disabled until a Go API endpoint is configured. GitHub Pages does not store or send enquiries.
+The campaign script carries UTM values and `fbclid` from the collection page to a property page and adds attribution values and the page URL to each enquiry. Each form asks for name, phone, email, budget, configuration, buying timeline, purchase purpose, preferred contact method, site-visit interest, and any other requirements. Since GitHub Pages only hosts static files, submitting the form opens a prefilled WhatsApp message. The buyer reviews it and taps Send; the site itself does not store enquiry details.
+
+The WhatsApp destination is set in [`assets/contact-config.js`](assets/contact-config.js) as an international number using digits only. The configured number is `918050235236` (India country code +91 and the provided 10-digit sales number). The forms remain disabled if this setting is empty or invalid.
 
 ## Connect the GoDaddy domain to GitHub Pages
 

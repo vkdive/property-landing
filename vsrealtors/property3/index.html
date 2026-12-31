@@ -52,7 +52,7 @@
       </section>
 
       <section id="enquiry" class="enquiry-section" aria-labelledby="enquiry-title">
-        <div class="enquiry-copy"><p class="eyebrow">Property 03 enquiry</p><h2 id="enquiry-title">Request a quote.</h2><p>Share your requirements and the VS Realtors team can follow up once the enquiry service is connected.</p></div>
+        <div class="enquiry-copy"><p class="eyebrow">Property 03 enquiry</p><h2 id="enquiry-title">Request a quote.</h2><p>Tell us what you are looking for and the VS Realtors team will follow up about availability, pricing, or a site visit.</p></div>
         <div class="form-panel">
           <form class="enquiry-form" data-enquiry-form data-property-id="property3">
             <div class="form-field"><label for="p3-name">Name</label><input id="p3-name" name="name" autocomplete="name" placeholder="Your full name" required></div>
@@ -67,14 +67,15 @@
             <div class="form-field full"><label for="p3-message">Anything else we should know?</label><textarea id="p3-message" name="message" placeholder="Share any preferences or questions"></textarea></div>
             <input type="hidden" name="property_id"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid"><input type="hidden" name="referrer"><input type="hidden" name="landing_page">
             <label class="consent form-field full"><input name="contact_consent" type="checkbox" required><span>I agree to be contacted about this property enquiry.</span></label>
-            <p class="form-status" role="status">Enquiry submission is not connected yet. Details entered here are not sent or stored.</p>
-            <button class="button submit-button" type="submit" disabled>Enquiry service coming soon</button>
+            <p class="form-status" role="status" aria-live="polite">Preparing WhatsApp enquiry…</p>
+            <button class="button submit-button" type="submit" disabled>Continue to WhatsApp</button>
           </form>
         </div>
       </section>
       <section class="closing"><div><p class="eyebrow">Looking at more options?</p><h2>Explore the full <em>collection.</em></h2></div><a class="button" href="../index.html">All properties</a></section>
     </main>
     <footer class="container site-footer"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">V</span><span class="brand-name">VS REALTORS</span></a><p>Property 3 · Hypenation</p><div class="footer-links"><a href="../index.html">All properties</a><a href="#main">Back to top ↑</a></div></footer>
+    <script src="../../assets/contact-config.js" defer></script>
     <script src="../../assets/campaign.js" defer></script>
   </body>
 </html>
